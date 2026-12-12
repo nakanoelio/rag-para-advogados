@@ -1,5 +1,10 @@
 # rag-para-advogados / rag-for-lawyers
 
+## E-BOOKS
+
+- *RAG for Lawyers (and other non-programmer professionals)*, v.1 en-US: [PDF](references/en/rag-for-lawyers.pdf).
+- *RAG para Advogados (e outros profissionais não programadores)*, v.1 pt-BR: [PDF](references/pt-BR/rag-para-advogados.pdf).
+
 **English | [Português](#português)**
 
 ## English
@@ -243,3 +248,6 @@ Este trabalho está licenciado sob a
 [cc-by-nc-sa]: http://creativecommons.org/licenses/by-nc-sa/4.0/
 [cc-by-nc-sa-image]: https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png
 [cc-by-nc-sa-shield]: https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg
+
+[nakanoelio.ia.br](nakanoelio.ia.br)
+
