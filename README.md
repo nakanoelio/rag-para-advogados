@@ -1,4 +1,4 @@
-# rag-para-advogados
+# rag-para-advogados / rag-for-lawyers
 
 **English | [Português](#português)**
 
