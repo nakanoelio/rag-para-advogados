@@ -2,8 +2,13 @@
 
 ## E-BOOKS
 
-- *RAG for Lawyers (and other non-programmer professionals)*, v.1 en-US: [PDF](references/en/rag-for-lawyers.pdf).
-- *RAG para Advogados (e outros profissionais não programadores)*, v.1 pt-BR: [PDF](references/pt-BR/rag-para-advogados.pdf).
+<img src="ebooks/rag-for-lawyers-cover.png" alt="RAG for Lawyers – cover" width="200">
+
+- *RAG for Lawyers (and other non-programmer professionals)*, v.1 en-US: [PDF](ebooks/rag-for-lawyers.pdf).
+
+<img src="ebooks/rag-para-advogados-capa.png" alt="RAG para Advogados – capa" width="200">
+
+- *RAG para Advogados (e outros profissionais não programadores)*, v.1 pt-BR: [PDF](ebooks/rag-para-advogados.pdf).
 
 **English | [Português](#português)**
 
@@ -41,10 +46,10 @@ This skill is an **educational and diagnostic aid**: it helps you understand wha
 
 ### Source
 Both editions are free e-books by **Elio Nakano**:
-- *RAG for Lawyers (and other non-programmer professionals)*, v.1 en-US, 70 pages, 11 modules: [PDF](references/en/rag-for-lawyers.pdf).
-- *RAG para Advogados (e outros profissionais não programadores)*, v.1 pt-BR, 71 pages, 11 modules: [PDF](references/pt-BR/rag-para-advogados.pdf).
+- *RAG for Lawyers (and other non-programmer professionals)*, v.1 en-US, 70 pages, 11 modules: [PDF](ebooks/rag-for-lawyers.pdf).
+- *RAG para Advogados (e outros profissionais não programadores)*, v.1 pt-BR, 71 pages, 11 modules: [PDF](ebooks/rag-para-advogados.pdf).
 
-The chapters in Markdown are in [`capitulos/`](capitulos/README.md), and the full PDFs are included in `references/`, so the installed skill is self-contained.
+The chapters in Markdown are in [`capitulos/`](capitulos/README.md). The full PDFs and their covers are in [`ebooks/`](ebooks/), which is kept in the repository but is not part of the installed skill.
 
 The books state that their style is informal, that analogies and simplifications are didactic, that they are not technical manuals and are not legal advice, and that they were prepared with AI assistance. The `SKILL.md` and the files in `references/` are a distilled summary with actionable instructions; they do not reproduce the books and add no recommendations beyond them.
 
@@ -85,32 +90,37 @@ rag-para-advogados/
 │       ├── 09-montando-a-resposta-com-o-material-recuperado.md
 │       ├── 10-o-fluxo-completo-em-uma-visao-so.md
 │       └── 11-limitacoes-do-rag-basico-e-cuidados-no-juridico-corporativo.md
-└── references/
+├── references/
     ├── en/
     │   ├── context-instruction.md
     │   ├── failure-diagnosis.md
     │   ├── glossary-and-analogies.md
     │   ├── parameters-and-quick-test.md
-    │   ├── pipeline-rag.md
-    │   └── rag-for-lawyers.pdf
+    │   └── pipeline-rag.md
     └── pt-BR/
         ├── diagnostico-de-falhas.md
         ├── glossario-e-analogias.md
         ├── instrucao-de-contexto.md
         ├── parametros-e-teste-rapido.md
-        ├── pipeline-rag.md
-        └── rag-para-advogados.pdf
+        └── pipeline-rag.md
+└── ebooks/
+    ├── rag-for-lawyers.pdf
+    ├── rag-for-lawyers-cover.png
+    ├── rag-para-advogados.pdf
+    └── rag-para-advogados-capa.png
 ```
 
 ### How to install
 There is a single skill folder: `rag-para-advogados/`, with `SKILL.md` at its root.
 
+**Recommended:** download `rag-para-advogados.zip` from the [latest GitHub Release](https://github.com/nakanoelio/rag-para-advogados/releases/latest). It contains only the skill (`SKILL.md`, `references/`, `capitulos/` and `LICENSE`) without the PDFs, ready to use.
+
 **Claude**
-- *Claude Code / on-disk Agent Skills:* copy the whole folder to `~/.claude/skills/rag-para-advogados/` (the folder name must equal `name` in `SKILL.md`). On Windows: `%USERPROFILE%\.claude\skills\rag-para-advogados\`.
-- *Claude.ai:* zip the `rag-para-advogados` folder (with `SKILL.md` at the root of the folder) and upload it in *Settings > Capabilities > Skills*.
+- *Claude.ai:* upload `rag-para-advogados.zip` directly in *Settings > Capabilities > Skills*.
+- *Claude Code / on-disk Agent Skills:* unzip it and copy the `rag-para-advogados/` folder to `~/.claude/skills/rag-para-advogados/` (the folder name must equal `name` in `SKILL.md`). On Windows: `%USERPROFILE%\.claude\skills\rag-para-advogados\`.
 
 **Grok (Grok Bot)**
-Send the same folder (`rag-para-advogados/`, with `SKILL.md`, `references/` and `capitulos/`) to your Grok Bot and ask it to install it as the skill `rag-para-advogados`.
+Send `rag-para-advogados.zip` (or the unzipped `rag-para-advogados/` folder, with `SKILL.md`, `references/` and `capitulos/`) to your Grok Bot and ask it to install it as the skill `rag-para-advogados`.
 
 ### Notice
 Educational content. It is not legal advice and does not replace human validation of any tool's results.
@@ -161,10 +171,10 @@ Esta skill é um **auxílio educacional e de diagnóstico**: ajuda você a enten
 
 ### Fonte
 As duas edições são e-books gratuitos de **Elio Nakano**:
-- *RAG for Lawyers (and other non-programmer professionals)*, v.1 en-US, 70 páginas, 11 módulos: [PDF](references/en/rag-for-lawyers.pdf).
-- *RAG para Advogados (e outros profissionais não programadores)*, v.1 pt-BR, 71 páginas, 11 módulos: [PDF](references/pt-BR/rag-para-advogados.pdf).
+- *RAG for Lawyers (and other non-programmer professionals)*, v.1 en-US, 70 páginas, 11 módulos: [PDF](ebooks/rag-for-lawyers.pdf).
+- *RAG para Advogados (e outros profissionais não programadores)*, v.1 pt-BR, 71 páginas, 11 módulos: [PDF](ebooks/rag-para-advogados.pdf).
 
-Os capítulos em Markdown estão em [`capitulos/`](capitulos/README.md) e os PDFs completos estão incluídos em `references/`, então a skill instalada é independente.
+Os capítulos em Markdown estão em [`capitulos/`](capitulos/README.md). Os PDFs completos e suas capas estão em [`ebooks/`](ebooks/), que fica no repositório, mas não faz parte da skill instalada.
 
 Os livros informam que o estilo é informal, que analogias e simplificações são didáticas, que não são manuais técnicos nem aconselhamento jurídico e que foram elaborados com a assistência de IA. O `SKILL.md` e os arquivos de `references/` são um resumo destilado com instruções acionáveis; não reproduzem os livros e não acrescentam recomendações além deles.
 
@@ -205,32 +215,37 @@ rag-para-advogados/
 │       ├── 09-montando-a-resposta-com-o-material-recuperado.md
 │       ├── 10-o-fluxo-completo-em-uma-visao-so.md
 │       └── 11-limitacoes-do-rag-basico-e-cuidados-no-juridico-corporativo.md
-└── references/
+├── references/
     ├── en/
     │   ├── context-instruction.md
     │   ├── failure-diagnosis.md
     │   ├── glossary-and-analogies.md
     │   ├── parameters-and-quick-test.md
-    │   ├── pipeline-rag.md
-    │   └── rag-for-lawyers.pdf
+    │   └── pipeline-rag.md
     └── pt-BR/
         ├── diagnostico-de-falhas.md
         ├── glossario-e-analogias.md
         ├── instrucao-de-contexto.md
         ├── parametros-e-teste-rapido.md
-        ├── pipeline-rag.md
-        └── rag-para-advogados.pdf
+        └── pipeline-rag.md
+└── ebooks/
+    ├── rag-for-lawyers.pdf
+    ├── rag-for-lawyers-cover.png
+    ├── rag-para-advogados.pdf
+    └── rag-para-advogados-capa.png
 ```
 
 ### Como instalar
 Há uma única pasta de skill: `rag-para-advogados/`, com o `SKILL.md` na raiz.
 
+**Recomendado:** baixe o `rag-para-advogados.zip` do [Release mais recente no GitHub](https://github.com/nakanoelio/rag-para-advogados/releases/latest). Ele contém apenas a skill (`SKILL.md`, `references/`, `capitulos/` e `LICENSE`), sem os PDFs, pronto para usar.
+
 **Claude**
-- *Claude Code / Agent Skills em disco:* copie a pasta inteira para `~/.claude/skills/rag-para-advogados/` (o nome da pasta deve ser igual ao `name` do `SKILL.md`). No Windows: `%USERPROFILE%\.claude\skills\rag-para-advogados\`.
-- *Claude.ai:* compacte em zip a pasta `rag-para-advogados` (com o `SKILL.md` na raiz da pasta) e envie em *Settings > Capabilities > Skills*.
+- *Claude.ai:* envie o `rag-para-advogados.zip` diretamente em *Settings > Capabilities > Skills*.
+- *Claude Code / Agent Skills em disco:* descompacte e copie a pasta `rag-para-advogados/` para `~/.claude/skills/rag-para-advogados/` (o nome da pasta deve ser igual ao `name` do `SKILL.md`). No Windows: `%USERPROFILE%\.claude\skills\rag-para-advogados\`.
 
 **Grok (Grok Bot)**
-Envie a mesma pasta (`rag-para-advogados/`, com `SKILL.md`, `references/` e `capitulos/`) para o seu Grok Bot e peça que ele a instale como a skill `rag-para-advogados`.
+Envie o `rag-para-advogados.zip` (ou a pasta `rag-para-advogados/` descompactada, com `SKILL.md`, `references/` e `capitulos/`) para o seu Grok Bot e peça que ele a instale como a skill `rag-para-advogados`.
 
 ### Aviso
 Conteúdo educacional. Não é aconselhamento jurídico nem substitui a validação humana dos resultados de qualquer ferramenta.
@@ -249,5 +264,5 @@ Este trabalho está licenciado sob a
 [cc-by-nc-sa-image]: https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png
 [cc-by-nc-sa-shield]: https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg
 
-[nakanoelio.ia.br](nakanoelio.ia.br)
+[nakanoelio.ia.br](https://nakanoelio.ia.br)
 

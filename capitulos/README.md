@@ -5,6 +5,8 @@ Texto fiel dos livros de Elio Nakano, limpo para Markdown (sem cabeçalhos, roda
 - English: *RAG for Lawyers (and other non-programmer professionals)*, v.1 en-US
 - Português: *RAG para Advogados (e outros profissionais não programadores)*, v.1 pt-BR
 
+PDFs originais / Original PDFs (pasta `ebooks/` do repositório / repository folder): [English PDF](../ebooks/rag-for-lawyers.pdf) · [PDF em português](../ebooks/rag-para-advogados.pdf)
+
 Licença / License: CC BY-NC-SA 4.0 — Elio Nakano. Veja / See [`../LICENSE`](../LICENSE).
 
 | # | English | Português (pt-BR) |

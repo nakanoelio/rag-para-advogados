@@ -19,8 +19,10 @@ description: "Educational and diagnostic aid for lawyers and other non-programme
 | Diagnose / Diagnosticar | `references/en/failure-diagnosis.md` | `references/pt-BR/diagnostico-de-falhas.md` |
 | Parameters, quick test / Parâmetros, teste rápido | `references/en/parameters-and-quick-test.md` | `references/pt-BR/parametros-e-teste-rapido.md` |
 | Context instruction / Instrução de contexto | `references/en/context-instruction.md` | `references/pt-BR/instrucao-de-contexto.md` |
-| Book chapters, faithful text / Capítulos do livro, texto fiel | [`capitulos/README.md`](capitulos/README.md) → `capitulos/en/` | [`capitulos/README.md`](capitulos/README.md) → `capitulos/pt-BR/` |
-| Full book, to confirm a term, example or quote / Livro completo, para confirmar termo, exemplo ou citação | [`rag-for-lawyers.pdf`](references/en/rag-for-lawyers.pdf) | [`rag-para-advogados.pdf`](references/pt-BR/rag-para-advogados.pdf) |
+| Book chapters, index / Capítulos do livro, índice | [`capitulos/README.md`](capitulos/README.md) | [`capitulos/README.md`](capitulos/README.md) |
+| Full book (faithful Markdown text), to confirm a term, example or quote / Livro completo (texto fiel em Markdown), para confirmar termo, exemplo ou citação | [`capitulos/en/`](capitulos/en/00-disclaimer.md) (00–11) | [`capitulos/pt-BR/`](capitulos/pt-BR/00-disclaimer.md) (00–11) |
+
+For the full book text, read the chapter files in `capitulos/en/` or `capitulos/pt-BR/` (one `.md` per chapter, plus `00-disclaimer.md`); do not rely on PDFs. The original PDFs are kept in the repository's `ebooks/` folder for human readers and are not part of the installed skill. / Para o texto completo do livro, leia os arquivos de capítulo em `capitulos/en/` ou `capitulos/pt-BR/` (um `.md` por capítulo, mais `00-disclaimer.md`); não dependa de PDFs. Os PDFs originais ficam na pasta `ebooks/` do repositório, para leitores humanos, e não fazem parte da skill instalada.
 
 Read only what you need. / Leia só o que precisar.
 
